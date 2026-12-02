@@ -47,6 +47,7 @@
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
   <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
 </p>
@@ -58,6 +59,7 @@
   <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
   <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
 </p>
 
 **Web & Araçlar**
@@ -75,7 +77,7 @@
 
 | Proje | Açıklama | Teknolojiler |
 |---|---|---|
-| 😴 **[SleepApp](https://github.com/MuratEfeCamoglu/SleepApp)** | Uyku süresi, tahmini uyku evreleri ve kalite takibi yapan, verileri yalnızca cihazda tutan reklamsız uyku takipçisi. | **Flutter, Riverpod** |
+| 😴 **[SleepApp](https://github.com/MuratEfeCamoglu/SleepApp)** | Uyku süresi, tahmini uyku evreleri ve kalite takibi yapan reklamsız uyku takipçisi; Health Connect / Apple Sağlık'tan içe aktarma, rüya günlüğü ve yorumu. Veriler yalnızca cihazda. | **Flutter, Riverpod, Health Connect** |
 | 📸 **[OnePhoto](https://github.com/MuratEfeCamoglu/OnePhotoApp)** | Her gün tek fotoğrafla ay ay takvimde görsel zaman çizelgesi; tamamen çevrimdışı, hesapsız, 238 test. | **Flutter, Dart** |
 | 📺 **[Sezonluk](https://github.com/MuratEfeCamoglu/Series-Time)** | Türkçe dizi takip uygulaması: bölüm işaretleme, yaklaşan yayınlar, puan, tepki, spoiler korumalı yorumlar ve rozetler. | **Flutter, Riverpod, Supabase, TMDB** |
 | 📓 **[CepteStaj](https://github.com/MuratEfeCamoglu/CepteStaj)** | Stajyerler için offline-first staj defteri; resmi defter için PDF çıktısı ve kişisel staj günlüğü. | **Flutter, Provider, PDF** |
@@ -97,14 +99,19 @@
 
 | Proje | Açıklama | Teknolojiler |
 |---|---|---|
-| 🏀 **[NBA Sayı Tahmini](https://github.com/MuratEfeCamoglu/Nba_PPG_Tahmin)** · [canlı](https://nba-ppg-tahmin.vercel.app) | Sızıntısız regresyon pipeline'ı ile 406 oyuncunun 2026-27 maç başı sayı tahmini ve %80 tahmin aralığı; Ridge modeli naif ve Marcel baseline'larını yener (test MAE 2.40). | **Python, pandas, scikit-learn, LightGBM** |
-| 🧮 **[fantasy9cat](https://github.com/MuratEfeCamoglu/Nba_Players_FantasyValue)** · [canlı](https://nbaplayersfantasyvalue-site.vercel.app) | Fantezi NBA 9-cat liglerinde z-skor tabanlı oyuncu değerleme; her oyuncuyu 0–100 tek değere indirip hesabı adım adım gösterir. | **Python, pandas, nba_api** |
+| 🏀 **[NBA Üçlük Devrimi](https://github.com/MuratEfeCamoglu/NbaBlogWebiste)** · [canlı](https://nbablogwebsite.vercel.app/) | 2000-01 → 2025-26 arası 26 sezonluk veriyle üçlük devriminin analizi: şut matematiği, 1994-97 çizgi kısaltmasıyla doğal deney, KMeans ile oyuncu tipleri ve SHAP ile açıklanan LightGBM modeli. Aynı sitede Fantezi 9-cat oyuncu değerleri ve sezon öncesi Alt/Üst tahmin oyunu. | **Python, pandas, scikit-learn, LightGBM, SHAP, Jupyter** |
+
+## 🌐 Web Projeleri
+
+| Proje | Açıklama | Teknolojiler |
+|---|---|---|
+| 🏆 **[NBA Games](https://github.com/MuratEfeCamoglu/NbaGamesApp)** | Gerçek NBA istatistiklerinden üretilen 6 bilgi oyunu, Daily Challenge, streak, rozetler ve liderlik tablosu; cevap kontrolü ve puanlama sunucuda, kayıtsız misafir hesap, Türkçe / İngilizce. | **Next.js 16, React 19, TypeScript, Prisma, Turso, Playwright** |
+| 🚗 **[Tolga Oto Boya](https://github.com/MuratEfeCamoglu/TolgaOtoBoya-Website)** · [canlı](https://tolgaotoboya.vercel.app) | Aydın'daki bir oto boya atölyesi için animasyonlu, tek sayfalık kurumsal web sitesi. | **HTML, CSS, JavaScript** |
+| 🌐 **[Web-Sayfam](https://github.com/MuratEfeCamoglu/Web-Sayfam)** · [canlı](https://muratefecamoglu.vercel.app/) | Kişisel portfolyo sitesi. | **Next.js 14, Tailwind CSS, Framer Motion** |
 
 <details>
-<summary><b>Diğer projeler</b></summary>
+<summary><b>Diğer mobil projeler</b></summary>
 <br />
-
-**📱 Mobil**
 
 - ☁️ **[Skycast](https://github.com/MuratEfeCamoglu/Skycast-App)** — Anlık, saatlik ve 7 günlük tahmin, grafik ve harita destekli hava durumu (Flutter, OpenWeatherMap, fl_chart).
 - 🏠 **[FamilyTrackApp](https://github.com/MuratEfeCamoglu/FamilyTrackApp)** — Sevdiklerinizle özel günleri ve anıları takip eden hafıza defteri (Flutter, BLoC, Firebase Auth, Firestore).
@@ -112,12 +119,6 @@
 - 🏺 **[SavingsJarApp](https://github.com/MuratEfeCamoglu/SavingsJarApp)** — Hedef odaklı sanal "kavanozlar" ile birikim takibi (Flutter, Firebase, Google ile giriş).
 - 📝 **[ToDo App](https://github.com/MuratEfeCamoglu/ToDo-App)** — Kategori ve takvim görünümlü yapılacaklar listesi (Flutter).
 - 🛍️ **[Shopping App](https://github.com/MuratEfeCamoglu/Shoping_app)** — Provider mimarisiyle ürün listeleme ve sepet yönetimi (Flutter).
-
-**🌐 Web**
-
-- 🏀 **[NBA Sezon Öncesi Tahmin](https://github.com/MuratEfeCamoglu/NbaWebsite)** · [canlı](https://nba-website-gules.vercel.app) — 2026-27 NBA sezonu için sıralama ve Alt/Üst tahmin oyunu (Next.js 16, React 19, TypeScript).
-- 🌐 **[Web-Sayfam](https://github.com/MuratEfeCamoglu/Web-Sayfam)** — Kişisel portfolyo sitesi (Next.js 14, Tailwind CSS, Framer Motion, TypeScript).
-- 🚗 **[TolgaOtoBoya-Website](https://github.com/MuratEfeCamoglu/TolgaOtoBoya-Website)** · [canlı](https://tolga-oto-boya-website.vercel.app) — Bir oto boya atölyesi için tek sayfalık kurumsal web sitesi (HTML, CSS, JavaScript).
 
 </details>
 
