@@ -85,6 +85,7 @@
 | 🍋 **[RestaurantApp](https://github.com/MuratEfeCamoglu/RestaurantApp)** | Masa → mutfak → hesap → ödeme döngüsünü yöneten adisyon uygulaması ve REST API'si. | **Flutter, Dart (shelf), SQLite** |
 | 📡 **[Serial Bluetooth Terminal](https://github.com/MuratEfeCamoglu/Serial_Bluetooth_Terminal)** | Arduino / ESP32 gibi kartlarla Bluetooth Classic ve BLE üzerinden seri haberleşme terminali. | **Flutter, Bluetooth, BLE** |
 | 🏥 **[Sağlıkla App](https://github.com/MuratEfeCamoglu/Saglikla-App)** | Diyabet ve çölyak hastaları için barkod tarama ve görsel besin analizi sunan yapay zekâ destekli sağlık asistanı. 🥈 **BanüJam 2 Hackathon 2.si** | **Flutter, Firebase, Gemini AI** |
+| 📊 **[Expense Tracker](https://github.com/MuratEfeCamoglu/Expense-Tracker)** | Kategori ve renklerle harcama takibi; aylık bütçe, ay sonu tahmini, trend grafikleri, fiş fotoğrafı, döviz ve uygulama kilidi. Tüm veriler cihazda. | **Flutter, Provider, SQLite, fl_chart** |
 | 🛒 **[E-commerce App](https://github.com/MuratEfeCamoglu/E-commerce-App)** | Savunma elektroniği bileşen tedariki için B2B e-ticaret uygulaması (sepet, favoriler, siparişler). | **Flutter, Provider** |
 
 ## ⚙️ Backend & Yapay Zekâ Projeleri
@@ -100,6 +101,8 @@
 | Proje | Açıklama | Teknolojiler |
 |---|---|---|
 | 🏀 **[NBA Üçlük Devrimi](https://github.com/MuratEfeCamoglu/NbaBlogWebiste)** · [canlı](https://nbablogwebsite.vercel.app/) | 2000-01 → 2025-26 arası 26 sezonluk veriyle üçlük devriminin analizi: şut matematiği, 1994-97 çizgi kısaltmasıyla doğal deney, KMeans ile oyuncu tipleri ve SHAP ile açıklanan LightGBM modeli. Aynı sitede Fantezi 9-cat oyuncu değerleri ve sezon öncesi Alt/Üst tahmin oyunu. | **Python, pandas, scikit-learn, LightGBM, SHAP, Jupyter** |
+| 🏎️ **[PITWALL](https://github.com/MuratEfeCamoglu/F1Web)** | 2024–2026 Formula 1 sezonlarını gerçek veriyle inceleyen analiz sitesi: pist karşılaştırmaları, stint ve pit şeritleri, şampiyonluk hikâyesi ve GradientBoosting ile bitiş pozisyonu tahmini (grid baseline'ını yener). | **Python, scikit-learn, OpenF1, Vanilla JS, GSAP** |
+| 🧪 **[ML Dönem Ödevi](https://github.com/MuratEfeCamoglu/ML_DonemOdevi)** · [Colab](https://colab.research.google.com/github/MuratEfeCamoglu/ML_DonemOdevi/blob/main/ML_PROJE.ipynb) | Tek veri kümesinden (UCI obezite verisi) üç problem: Random Forest ve MLP ile sınıflandırma, regresyon ve KMeans kümeleme; sızıntısız pipeline ve 5-katlı CV. | **Python, scikit-learn, Jupyter** |
 
 ## 🌐 Web Projeleri
 
@@ -113,9 +116,8 @@
 <summary><b>Diğer mobil projeler</b></summary>
 <br />
 
-- ☁️ **[Skycast](https://github.com/MuratEfeCamoglu/Skycast-App)** — Anlık, saatlik ve 7 günlük tahmin, grafik ve harita destekli hava durumu (Flutter, OpenWeatherMap, fl_chart).
+- ☁️ **[Skycast](https://github.com/MuratEfeCamoglu/Skycast-App)** — Anlık, saatlik ve 5 günlük tahmin, grafik ve harita destekli hava durumu (Flutter, OpenWeatherMap, fl_chart).
 - 🏠 **[FamilyTrackApp](https://github.com/MuratEfeCamoglu/FamilyTrackApp)** — Sevdiklerinizle özel günleri ve anıları takip eden hafıza defteri (Flutter, BLoC, Firebase Auth, Firestore).
-- 📊 **[Expense Tracker](https://github.com/MuratEfeCamoglu/Expense-Tracker)** — Harcama takibi, kategorilendirme ve grafiksel analiz (Flutter, Provider, fl_chart).
 - 🏺 **[SavingsJarApp](https://github.com/MuratEfeCamoglu/SavingsJarApp)** — Hedef odaklı sanal "kavanozlar" ile birikim takibi (Flutter, Firebase, Google ile giriş).
 - 📝 **[ToDo App](https://github.com/MuratEfeCamoglu/ToDo-App)** — Kategori ve takvim görünümlü yapılacaklar listesi (Flutter).
 - 🛍️ **[Shopping App](https://github.com/MuratEfeCamoglu/Shoping_app)** — Provider mimarisiyle ürün listeleme ve sepet yönetimi (Flutter).
